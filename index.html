@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vigey Search</title>
+    <link rel="icon" type="image/png" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="logo-container">
+        <img src="1.png" alt="Vigey Logo" class="logo-image">
+        <h1 class="site-title">Vigey</h1>
+    </div>
+
+    <div class="search-container">
+        <form action="https://www.google.com/search" method="get">
+            <input type="search" id="site-search" name="q" placeholder="Search with Vigey...">
+            <button type="submit" class="search-button">Search</button>
+        </form>
+    </div>
+
+    <div class="shortcut-links">
+        <a href="https://www.google.com/chrome/webstore/" target="_blank" class="shortcut">
+            <span class="shortcut-icon"><img src="https://s2.googleusercontent.com/s2/favicons?domain=https://www.google.com/chrome/webstore/" alt="Web Store icon"></span>
+            <span class="shortcut-text">Web Store</span>
+            <div class="shortcut-actions">
+                <i class="fas fa-edit edit-btn"></i>
+                <i class="fas fa-times-circle remove-btn"></i>
+            </div>
+        </a>
+        <a href="https://web.whatsapp.com/" target="_blank" class="shortcut">
+            <span class="shortcut-icon"><img src="https://s2.googleusercontent.com/s2/favicons?domain=https://web.whatsapp.com/" alt="WhatsApp icon"></span>
+            <span class="shortcut-text">WHATS APP</span>
+            <div class="shortcut-actions">
+                <i class="fas fa-edit edit-btn"></i>
+                <i class="fas fa-times-circle remove-btn"></i>
+            </div>
+        </a>
+        <a href="https://www.naanmudhalvan.in/" target="_blank" class="shortcut">
+            <span class="shortcut-icon"><img src="https://s2.googleusercontent.com/s2/favicons?domain=https://www.naanmudhalvan.in/" alt="NAAN icon"></span>
+            <span class="shortcut-text">NAAN</span>
+            <div class="shortcut-actions">
+                <i class="fas fa-edit edit-btn"></i>
+                <i class="fas fa-times-circle remove-btn"></i>
+            </div>
+        </a>
+        <a href="#" class="add-shortcut" id="open-modal-btn">
+            <span class="add-icon">
+                <i class="fas fa-plus"></i>
+            </span>
+            <span class="add-text">Add shortcut</span>
+        </a>
+    </div>
+
+    <div id="add-shortcut-modal" class="modal">
+        <div class="modal-content">
+            <h2 class="modal-title">Add shortcut</h2>
+            <div class="form-group">
+                <label for="shortcut-name">Name</label>
+                <input type="text" id="shortcut-name" placeholder="Name">
+            </div>
+            <div class="form-group">
+                <label for="shortcut-url">URL</label>
+                <input type="url" id="shortcut-url" placeholder="URL">
+            </div>
+            <div class="modal-buttons">
+                <button class="modal-btn" id="cancel-btn">Cancel</button>
+                <button class="modal-btn done" id="done-btn">Done</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
